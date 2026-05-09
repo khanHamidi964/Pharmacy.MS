@@ -29,13 +29,12 @@ $logo_name = App\Models\LogoName::get()->first();
         </div>
         @endif
     <div class="card-body px-5 py-5">
+        
         <div class="d-flex justify-content-center">
             <img src="{{ asset('storage/logo/' . $logo_name->logo) }}" alt="" width="150px">
         </div>
         <h3 class="card-title text-center mb-3">Login in {{ $logo_name->name }}</h3>
         <hr>
-
-      
         <form method="POST" action="{{route('check.login.user')}}">
             @csrf
             <div class="form-group">

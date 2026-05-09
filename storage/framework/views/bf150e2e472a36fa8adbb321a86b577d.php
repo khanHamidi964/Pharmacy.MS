@@ -32,8 +32,6 @@ $logo_name = App\Models\LogoName::get()->first();
         </div>
         <h3 class="card-title text-center mb-3">Login in <?php echo e($logo_name->name); ?></h3>
         <hr>
-
-      
         <form method="POST" action="<?php echo e(route('check.login.user')); ?>">
             <?php echo csrf_field(); ?>
             <div class="form-group">
